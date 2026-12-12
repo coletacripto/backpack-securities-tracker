@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-11T07:01:19.512779Z",
+  "updatedAt": "2026-12-12T06:59:15.243926Z",
   "title": "Backpack Securities",
   "subtitle": "Backpack Tokenized Equity Flow",
   "description": "Daily liquidity, market share and holder metrics for Backpack-listed equities on Solana.",
   "metrics": {
     "dailyVolume": {
       "label": "24H tracked Backpack flow",
-      "value": 34490177.37,
-      "display": "$34.5M",
-      "change": 1.1,
+      "value": 32039464.8,
+      "display": "$32.0M",
+      "change": 1.6,
       "accent": "blue"
     },
     "solanaShare": {
       "label": "Backpack share of Solana equity flow",
-      "value": 80.5,
-      "display": "80.5%",
-      "detail": "$37.6M of $46.6M",
-      "change": -0.04,
+      "value": 81.5,
+      "display": "81.5%",
+      "detail": "$33.7M of $41.3M",
+      "change": 0.13,
       "changeSuffix": "p",
       "accent": "violet"
     },
     "holders": {
       "label": "Holder accounts",
-      "value": 200502,
-      "display": "200,502",
+      "value": 201543,
+      "display": "201,543",
       "change": 0,
       "accent": "green"
     },
     "cumulativeVolume": {
       "label": "Historical Backpack flow",
-      "value": 5315284478.29,
+      "value": 5348943602.62,
       "display": "$5.3B",
       "detail": "Blockworks history through 2026-07-24",
       "accent": "gold"
@@ -41,18 +41,18 @@
       "name": "SpaceX",
       "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
       "color": "#4aa7ff",
-      "price": "$136.18",
-      "change24h": -1.5,
-      "volume24h": "$16.1M",
-      "volumeRaw": 16078634.04,
-      "supply": "108.6K",
+      "price": "$144.51",
+      "change24h": 5.8,
+      "volume24h": "$15.4M",
+      "volumeRaw": 15398191.46,
+      "supply": "104.8K",
       "supplyChange": "0.0%",
-      "holders": "182,606",
-      "holdersChange": "+1.1%",
+      "holders": "183,609",
+      "holdersChange": "+1.0%",
       "volumeSource": "Jupiter",
       "trades24h": 12201,
       "volumeStatus": "indexed",
-      "holdersRaw": 182606,
+      "holdersRaw": 183609,
       "holdersSource": "Jupiter"
     },
     {
@@ -60,18 +60,18 @@
       "name": "Micron",
       "mint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
       "color": "#9b52ff",
-      "price": "$705.11",
-      "change24h": -2.7,
-      "volume24h": "$17.9M",
-      "volumeRaw": 17896603.71,
-      "supply": "7.8K",
+      "price": "$765.73",
+      "change24h": 8.5,
+      "volume24h": "$16.3M",
+      "volumeRaw": 16290659.54,
+      "supply": "6.1K",
       "supplyChange": "0.0%",
-      "holders": "6,966",
-      "holdersChange": "-0.3%",
+      "holders": "6,978",
+      "holdersChange": "-0.4%",
       "volumeSource": "Jupiter",
       "trades24h": 28905,
       "volumeStatus": "indexed",
-      "holdersRaw": 6966,
+      "holdersRaw": 6978,
       "holdersSource": "Jupiter"
     },
     {
@@ -79,18 +79,18 @@
       "name": "SanDisk",
       "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
       "color": "#ffd76b",
-      "price": "$83.58",
-      "change24h": -8.4,
-      "volume24h": "$293.1K",
-      "volumeRaw": 293140.6,
+      "price": "$86.12",
+      "change24h": 2.7,
+      "volume24h": "$230.5K",
+      "volumeRaw": 230526.17,
       "supply": "9.1K",
       "supplyChange": "0.0%",
-      "holders": "7,500",
-      "holdersChange": "+0.5%",
+      "holders": "7,528",
+      "holdersChange": "+0.9%",
       "volumeSource": "Jupiter",
       "trades24h": 5166,
       "volumeStatus": "indexed",
-      "holdersRaw": 7500,
+      "holdersRaw": 7528,
       "holdersSource": "Jupiter"
     },
     {
@@ -98,26 +98,22 @@
       "name": "Roundhill Memory ETF",
       "mint": "DRAMjSWR7HRfJKjRkvQWYL2bcaejaVhuxEcjf4pAY4Cw",
       "color": "#22d7a8",
-      "price": "$38.95",
-      "change24h": -5.8,
-      "volume24h": "$221.8K",
-      "volumeRaw": 221799.02,
+      "price": "$40.60",
+      "change24h": 4.2,
+      "volume24h": "$120.1K",
+      "volumeRaw": 120087.63,
       "supply": "11.5K",
       "supplyChange": "0.0%",
-      "holders": "3,430",
+      "holders": "3,428",
       "holdersChange": "+0.5%",
       "volumeSource": "Jupiter",
       "trades24h": null,
       "volumeStatus": "indexed",
-      "holdersRaw": 3430,
+      "holdersRaw": 3428,
       "holdersSource": "Jupiter"
     }
   ],
   "share7d": [
-    {
-      "date": "2026-12-04",
-      "value": 63.9
-    },
     {
       "date": "2026-12-05",
       "value": 76.8
@@ -141,6 +137,10 @@
     {
       "date": "2026-12-11",
       "value": 80.5
+    },
+    {
+      "date": "2026-12-12",
+      "value": 81.5
     }
   ],
   "notes": [
